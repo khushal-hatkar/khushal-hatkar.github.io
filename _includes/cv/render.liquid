@@ -57,6 +57,17 @@
         {% comment %} RenderCV format {% endcomment %}
         {% assign cv = site.data.cv.cv %}
 
+        {% comment %}
+          Local override: hide the stray default list bullet next to each entry's date
+          in the Education and Experience sections only (other sections unchanged).
+        {% endcomment %}
+        <style>
+          a#education + .card li.list-group-item,
+          a#experience + .card li.list-group-item {
+            list-style-type: none;
+          }
+        </style>
+
         <!-- Header/Contact Information -->
         {% if cv.name or cv.label or cv.location or cv.email or cv.phone or cv.website %}
           <div class="card mt-3 p-3">
