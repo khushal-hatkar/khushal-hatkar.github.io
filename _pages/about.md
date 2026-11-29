@@ -21,7 +21,7 @@ latest_posts:
 ---
 
 
-Hey! I'm Khushal, a BS-MS student in Materials Science at the **Indian Institute of Science (IISc), Bangalore**, currently working in the **FTFEML Lab** at the **Centre for Nanoscience and Engineering (CeNSE)** under the supervision of **Prof. Pavan Nukala**.
+Hey! I'm Khushal, a BS-MS student in Materials Science at the **Indian Institute of Science (IISc), Bangalore**, currently working in the **FTFEML Lab** at the **Centre for Nano Science and Engineering (CeNSE)** under the supervision of **Prof. Pavan Nukala**.
 
 I’m broadly interested in leveraging in-situ and operando electron microscopy to study structure-property relationships at the nanoscale. Over my four or so years at IISc, I have had the privilege of exploring this fascinating field of materials science and had the opportunity to work on a few interesting projects and honing my skills along the way. I am actively trying to learn and understand how nanoscale dynamics in materials define our world and push the frontiers of science and technology. In my free time, I like to play chess and badminton, go running, and also catch up on reading books. Making this website started as a little side project to make a personal corner for me on the internet, and I shall work on it and bring some interesting additions in the future as well.
 
@@ -56,13 +56,13 @@ I am actively seeking **PhD positions in In-situ Transmission Electron Microscop
 
 - **Electron Microscopy:** TEM / STEM (ThermoFisher Titan Themis, Tecnai T20-ST), SEM (Apreo 2S, Helios G4-UX FIB-SEM), EBSD, EDS, WDS, AFM (Park NX20).
 - **Spectroscopy & Diffraction:** In-situ Raman Spectroscopy (Horiba LabRAM HR), X-Ray Diffraction (Rigaku XRD).
-- **Simulation & Analysis:** HyperSpy, abTEM, py4DSTEM, COMSOL Multiphysics, CrystalMaker, CrystalDiffract, DigitalMicrograph, ImageJ/Fiji, OriginPro, LMFIT.
+- **Simulation & Analysis:** HyperSpy, abTEM, py4DSTEM, COMSOL Multiphysics, CrystalMaker, CrystalDiffract, DigitalMicrograph, ImageJ/Fiji, Origin, Fityk, LabSpec 6, LMFIT.
 - **Programming:** Python (SciPy, NumPy, Matplotlib, Pandas, scikit-image), C, Java, LaTeX / Typst.
 
 ---
 
 ### Honors & Teaching
-- **KVPY-SA Fellow (2020–21):** All India Rank **297** (awarded by DST, Govt. of India).
+- **KVPY-SA Fellow (2020):** All India Rank **297** (awarded by DST, Govt. of India).
 - **Teaching Assistant:** *Materials Design: Electronic, Electromechanical & Optical Functions (NE 240)*, IISc.
 - **IELTS:** Band **8.0** (Fluent).
 

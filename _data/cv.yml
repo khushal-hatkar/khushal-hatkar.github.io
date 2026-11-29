@@ -3,6 +3,9 @@ cv:
   name: Khushal Hatkar
   label: BS-MS in Materials Science
   email: khushalg@iisc.ac.in
+  address:
+    city: Bengaluru
+    region: Karnataka, India
   image: ''
   summary: 'Broadly interested in in-situ and operando electron microscopy and advanced
     characterisation for probing structure–property relationships in functional materials.
@@ -33,7 +36,7 @@ cv:
       - 'Previous Semester TGPA: 9.8/10'
       - 'Focus: Electron Microscopy, Raman Spectroscopy, Functional Materials'
     Experience:
-    - company: Centre for Nanoscience Engineering (CeNSE), IISc
+    - company: Centre for Nano Science and Engineering (CeNSE), IISc
       position: 'Master''s Thesis (Supervisor: Prof. Pavan Nukala)'
       location: Bengaluru, India
       start_date: 2026-06
@@ -51,7 +54,7 @@ cv:
       start_date: 2026-01
       end_date: present
       summary: Tutored multiple high school students (grades 9-12)
-    - company: Centre for Nanoscience Engineering (CeNSE), IISc
+    - company: Centre for Nano Science and Engineering (CeNSE), IISc
       position: 'Bachelor''s Thesis (Supervisor: Prof. Pavan Nukala)'
       location: Bengaluru, India
       start_date: 2025-08
@@ -94,6 +97,9 @@ cv:
       date: 2020-01
       awarder: Dept. of Science & Technology, Govt. of India
       summary: Fully funded federal scholarship program
+    Conferences:
+    - bullet: 2025 IEEE South Asia Ferroelectrics Symposium (SAFS)
+    - bullet: EMSI 2025 Conference
     Certificates:
     - name: 'Microsoft Certified: Azure AI Fundamentals'
       date: 2021-06
@@ -111,8 +117,8 @@ cv:
     - name: Simulation & Analysis
       icon: fa-solid fa-chart-line
       keywords:
-      - COMSOL Multiphysics | CrystalMaker | CrystalDiffract | Origin | ImageJ | Fityk
-        | LabSpec 6
+      - HyperSpy | abTEM | py4DSTEM | COMSOL Multiphysics | CrystalMaker | CrystalDiffract
+        | DigitalMicrograph | ImageJ/Fiji | Origin | Fityk | LabSpec 6 | LMFIT
     - name: Programming
       icon: fa-solid fa-code
       keywords:
@@ -130,8 +136,4 @@ cv:
       keywords:
       - Convenor, Amalgam (2025-2026) | Core Team Member, Grain Boundary (2025-2026) | Recreational Coordinator,
         Pravega XI (2024)
-    - name: Conferences
-      icon: fa-solid fa-chalkboard-user
-      keywords:
-      - 2025 IEEE South Asia Ferroelectrics Symposium (SAFS) | EMSI 2025 Conference
   location: Bengaluru, India
